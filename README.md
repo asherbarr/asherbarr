@@ -20,8 +20,7 @@
 ---
 
 ## 📦 My Projects
-*(Updating / nothing listed right now.)*
-
+- [FiveM-Launcher](https://github.com/asherbarr/FiveM-Launcher) — Custom FiveM launcher.
 ---
 
 ## 🛠️ Software & Tools I Use
